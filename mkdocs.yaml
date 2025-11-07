@@ -1,0 +1,8 @@
+site_name: "hello-jackson"
+site_description: "hello world"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core

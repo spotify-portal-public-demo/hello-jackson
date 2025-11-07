@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: hello-jackson
+  description: "hello world"
+  tags:
+    - react
+    - nextjs
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: spotify-portal-public-demo/hello-jackson
+    sonarqube.org/project-key: spotify-portal-public-demo_hello-jackson
+    grafana/dashboard-selector: hello-jackson
+    backstage.io/kubernetes-id: hello-jackson
+    backstage.io/kubernetes-namespace: hello-jackson
+    backstage.io/kubernetes-label-selector: app=hello-jackson
+spec:
+  type: website
+  lifecycle: experimental
+  owner: "group:default/discovery"
+  system: "system:default/search"
